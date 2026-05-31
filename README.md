@@ -1,6 +1,6 @@
-# ChatBot_LangChain-OpenAILLM
+# ChatBot_LangChain-GoogleGenAI
 
-A small example chatbot using LangChain and Google's Generative AI (via the `langchain-google-genai` / `google-generativeai` integration). The project demonstrates how to wire environment secrets, launch a Jupyter notebook demo, and run a tiny FastAPI app for testing.
+A chatbot using LangChain and Google's Generative AI (via the `langchain-google-genai` / `google-generativeai` integration). The project demonstrates how to wire environment secrets, launch a Jupyter notebook demo, and run a tiny FastAPI app for testing.
 
 **Repository structure**
 
@@ -70,3 +70,16 @@ Contributing
 
 License
 - MIT (or specify your preferred license)
+
+<img width="1920" height="1080" alt="Screenshot (679)" src="https://github.com/user-attachments/assets/b7663701-46d6-475e-a57f-349d1811e61b" />
+
+<img width="1920" height="1080" alt="Screenshot (674)" src="https://github.com/user-attachments/assets/a05d7603-d916-474b-9c2a-5e9ff7b5926d" />
+
+<img width="1920" height="1080" alt="Screenshot (675)" src="https://github.com/user-attachments/assets/77197db2-fbd9-4970-8317-782c71eac86e" />
+
+<img width="1920" height="1080" alt="Screenshot (677)" src="https://github.com/user-attachments/assets/b401f48c-dc75-420f-a6b7-93b6f3ad1fae" />
+
+
+
+
+
